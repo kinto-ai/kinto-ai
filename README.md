@@ -32,7 +32,7 @@ Aplicación web para que una clínica dental arme el plan de tratamiento de cada
 
 En redes comparto lo que construyo, cómo lo construyo y skills para sacarle más provecho a Claude Code.
 
-| | |
+| Red | Cuenta |
 |---|---|
 | Instagram | [@kendal.segura](https://www.instagram.com/kendal.segura) |
 | TikTok | [@kendal.sm](https://www.tiktok.com/@kendal.sm) |
